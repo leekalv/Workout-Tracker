@@ -1,0 +1,60 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+main {
+  text-align: center;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightgray;
+  color: darkslategray;
+  margin: 0;
+  padding: 20px;
+}
+
+input {
+  padding: 8px 12px;
+}
+
+button {
+  padding: 8px 16px;
+}
+
+
+tr th {
+  border: 1px solid dimgray;
+  color: dimgray;
+  padding: 10px 14px;
+}
+
+tr td {
+  border: 1px solid darkslategray;
+  color: darkslategray;
+  padding: 10px 14px;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+footer {
+  margin-top: 40px;
+  color: dimgray;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
